@@ -1,0 +1,18 @@
+[browser]
+gatherUsageStats = false
+
+[server]
+headless = true
+address = "localhost"
+maxUploadSize = 5
+
+[client]
+toolbarMode = "viewer"
+
+[theme]
+base = "light"
+primaryColor = "#2D5A7B"
+backgroundColor = "#FAF9F6"
+secondaryBackgroundColor = "#F2F1EC"
+textColor = "#1C1C1E"
+font = "sans serif"
